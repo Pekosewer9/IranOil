@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(pip install xlrd --trusted-host pypi.org --trusted-host files.pythonhosted.org 2>&1)",
+      "PowerShell(cd \"d:\\\\项目文件夹\\\\数理统计大作业\"; powershell -ExecutionPolicy Bypass -File _read_xls.ps1 2>&1)"
+    ]
+  }
+}

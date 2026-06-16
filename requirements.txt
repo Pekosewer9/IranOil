@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+openpyxl
+yfinance
+pandas-datareader
+python-dateutil
+tqdm
+pytest
+xlrd
+pywin32
